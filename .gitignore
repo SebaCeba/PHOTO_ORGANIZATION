@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.pyc
+__pycache__/
+.vscode/
+.DS_Store
+backend/config.json
+dist/
+build/

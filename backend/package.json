@@ -1,0 +1,21 @@
+{
+  "name": "organizador-fotos-backend",
+  "version": "1.0.0",
+  "description": "Backend para organizar fotos por fecha",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["photos", "organizer", "express"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
